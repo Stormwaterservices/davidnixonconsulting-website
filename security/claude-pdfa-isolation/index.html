@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Security, PDF/A & Isolated Claude Architecture | David Nixon Consulting</title>
+  <meta name="description" content="How David Nixon Consulting protects council engineering records using offline PDF/A conversion, isolated client vaults, Anthropic Claude via Australian AWS Bedrock/Vertex AI, zero model training, and Certificates of Deletion.">
+  <link rel="canonical" href="https://davidnixonconsulting.com.au/security/claude-pdfa-isolation/">
+  <style>
+    :root { --navy:#0b1f3a; --navy-dark:#071526; --teal:#0d9488; --teal-light:#5eead4; --bg:#f8fafc; --border:#e2e8f0; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:Inter,system-ui,-apple-system,sans-serif; color:#1e293b; line-height:1.65; background:#fff; }
+    header { background:var(--navy); color:#fff; padding:1rem 2rem; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; }
+    .brand { font-size:1.15rem; font-weight:700; color:#fff; text-decoration:none; }
+    .brand span { color:var(--teal-light); font-weight:400; font-size:.95rem; }
+    nav a { color:#e2e8f0; text-decoration:none; font-weight:500; font-size:.92rem; margin-left:1.25rem; }
+    nav a:hover { color:var(--teal-light); }
+    .hero { background:linear-gradient(135deg,var(--navy) 0%,var(--navy-dark) 100%); color:#fff; padding:4.5rem 2rem; }
+    .container { max-width:1100px; margin:0 auto; padding:0 1.5rem; }
+    .eyebrow { color:var(--teal-light); text-transform:uppercase; letter-spacing:.08em; font-size:.8rem; font-weight:700; margin-bottom:.75rem; }
+    h1 { font-size:2.4rem; line-height:1.15; margin-bottom:1rem; }
+    h2 { color:var(--navy); font-size:1.65rem; margin:2.5rem 0 1rem; }
+    .lead { font-size:1.15rem; color:#cbd5e1; max-width:760px; }
+    table { width:100%; border-collapse:collapse; margin:1.5rem 0; font-size:.95rem; }
+    th, td { border:1px solid var(--border); padding:.85rem 1rem; text-align:left; }
+    th { background:var(--navy); color:#fff; }
+    tr:nth-child(even) { background:var(--bg); }
+    ul.checks { list-style:none; margin:1.5rem 0; }
+    ul.checks li { background:var(--bg); border-left:4px solid var(--teal); padding:1rem 1.25rem; margin-bottom:.75rem; border-radius:4px; }
+    .btn { display:inline-block; background:var(--teal); color:#fff; padding:.85rem 1.6rem; border-radius:4px; text-decoration:none; font-weight:600; margin-top:1.5rem; }
+    footer { background:var(--navy-dark); color:#94a3b8; padding:2.5rem 2rem; font-size:.9rem; margin-top:4rem; }
+    footer a { color:var(--teal-light); text-decoration:none; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="/" class="brand">David Nixon Consulting <span>| SSA</span></a>
+    <nav>
+      <a href="/#services">5-Stage Model</a>
+      <a href="/services/system-hardening/">System Hardening</a>
+      <a href="/procurement/local-buy-lb312/">LB312 Procurement</a>
+      <a href="/security/claude-pdfa-isolation/">Data Security</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="eyebrow">One Client = One Vault • ISO/IEC 27001 &amp; AS ISO/IEC 42001</div>
+      <h1>Data Security, Offline PDF/A &amp; Isolated Claude Architecture</h1>
+      <p class="lead">Strict logical isolation, Australian data residency, zero third-party model training, and verified deletion upon project handover.</p>
+      <a href="/#contact" class="btn">Request Our Security Declaration Sheet</a>
+    </div>
+  </section>
+
+  <main class="container">
+    <h2>3-Tier Client Isolation Model</h2>
+    <table>
+      <thead>
+        <tr><th>Protection Tier</th><th>How Data Is Handled</th><th>AI Environment</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Tier 1: Isolated Client Vault</strong><br><em>(Standard)</em></td>
+          <td>Dedicated, single-tenant workspace exclusively for one council or client. Zero cross-client sharing; purged upon completion.</td>
+          <td><strong>Anthropic Claude (Enterprise / Team)</strong> — commercial zero-training terms.</td>
+        </tr>
+        <tr>
+          <td><strong>Tier 2: Australian Private Cloud API</strong><br><em>(Sensitive)</em></td>
+          <td>Programmatic processing with <strong>Zero Data Retention (ZDR)</strong> inside Sydney or Melbourne data centres.</td>
+          <td><strong>Claude via AWS Bedrock (<code>ap-southeast-2</code>)</strong> or <strong>Google Vertex AI (<code>australia-southeast1</code>)</strong>.</td>
+        </tr>
+        <tr>
+          <td><strong>Tier 3: Air-Gapped / Client-Hosted</strong><br><em>(Critical Infrastructure)</em></td>
+          <td>Zero data leaves your network. Offline archival <code>PDF/A</code> conversion and schema delivery inside your secure perimeter.</td>
+          <td>No external AI used—we supply schemas, prompts, and governance for your IT team.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Five Non-Negotiable Safeguards</h2>
+    <ul class="checks">
+      <li><strong>1. Offline PDF/A Conversion First:</strong> Physical plans and legacy records are scanned and converted to ISO archival <code>PDF/A</code> locally before any automated analysis begins.</li>
+      <li><strong>2. Zero Model Training Guarantee:</strong> We never use consumer or free AI accounts. Client engineering records are never retained or used to train foundation models.</li>
+      <li><strong>3. Australian Data Residency:</strong> All cloud API processing routes through Sydney or Melbourne regions.</li>
+      <li><strong>4. Human-in-the-Loop Engineering QA:</strong> Every AI-assisted extraction, gap report, or redline is verified by qualified engineering personnel prior to delivery.</li>
+      <li><strong>5. Certificate of Deletion:</strong> Once your IT team signs off on the <code>PDF/A</code>, <code>JSON</code>, or <code>CSV</code> handoff package, all temporary working copies are purged—with a formal Certificate of Deletion supplied on request.</li>
+    </ul>
+  </main>
+
+  <footer>
+    <div class="container">
+      <strong>David Nixon Consulting</strong> | A division of <a href="https://stormwaterservices.au/">Stormwater Services Australia</a><br>
+      226 Crown Street, Darlinghurst NSW 2010 • <a href="mailto:david@davidnixonconsulting.com.au">david@davidnixonconsulting.com.au</a><br>
+      ISO/IEC 27001 &amp; AS ISO/IEC 42001 Aligned • Zero Model Training
+    </div>
+  </footer>
+</body>
+</html>
