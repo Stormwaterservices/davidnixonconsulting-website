@@ -60,4 +60,145 @@
     .trust-bar span { margin:0 1rem; display:inline-block; }
     section { padding:4rem 0; }
     .alt { background:var(--bg); border-top:1px solid var(--border); border-bottom:1px solid var(--border); }
-    .grid { display:grid; grid
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:1.25rem; margin-top:2rem; }
+    .grid-3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:1.5rem; margin-top:2rem; }
+    .card { background:#fff; border:1px solid var(--border); border-top:4px solid var(--teal); padding:1.5rem; border-radius:6px; }
+    .card h3 { color:var(--navy); margin-bottom:.5rem; font-size:1.1rem; }
+    .card p { font-size:.93rem; color:var(--slate); }
+    table { width:100%; border-collapse:collapse; margin:1.5rem 0; font-size:.95rem; background:#fff; }
+    th, td { border:1px solid var(--border); padding:.85rem 1rem; text-align:left; }
+    th { background:var(--navy); color:#fff; }
+    footer { background:var(--navy-dark); color:#94a3b8; padding:3rem 2rem; font-size:.9rem; }
+    footer a { color:var(--teal-light); text-decoration:none; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="/" class="brand">David Nixon Consulting <span>| A division of Stormwater Services Australia</span></a>
+    <nav>
+      <a href="#services">5-Stage Model</a>
+      <a href="/services/system-hardening/">System Hardening</a>
+      <a href="/procurement/local-buy-lb312/">LB312 Procurement</a>
+      <a href="/security/claude-pdfa-isolation/">Data Security</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="eyebrow">David Nixon Consulting • Stormwater Services Australia</div>
+      <h1>Turn Legacy Engineering Records &amp; Hazard Sensors Into Trusted, AI-Ready Knowledge.</h1>
+      <p class="lead">We don’t sell software. Backed by real-world engineering experience and alignment with ISO 9001, ISO/IEC 27001, and AS ISO/IEC 42001, we assess and harden your current systems, educate your teams, modernise tenders and policies, and hand clean data directly to your IT team.</p>
+      <a href="#contact" class="btn">Request a 2-Week Diagnostic</a>
+      <a href="#services" class="btn btn-outline">View Our 5-Stage Framework</a>
+    </div>
+  </section>
+
+  <div class="trust-bar">
+    <span>✓ ISO 9001 Aligned</span>
+    <span>✓ ISO/IEC 27001 Aligned</span>
+    <span>✓ AS ISO/IEC 42001 Aligned</span>
+    <span>✓ Local Buy LB312 Supplier</span>
+    <span>✓ NSW LGP1208-5 Ready</span>
+    <span>✓ Zero Software Lock-In</span>
+  </div>
+
+  <section>
+    <div class="container">
+      <h2>You Don’t Have a Software Shortage. You Have a Knowledge &amp; Governance Problem.</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Fragmented Archives</h3>
+          <p>Decades of civil, structural, geotechnical, stormwater, and municipal drawings sit trapped in unindexed PDFs, physical plan rooms, and superseded spreadsheets.</p>
+        </div>
+        <div class="card">
+          <h3>Unhardened Systems &amp; Sensors</h3>
+          <p>Asset registers, GIS repositories, and live stormwater or natural hazard telemetry networks lack consistent ownership, revision locks, and resilience planning.</p>
+        </div>
+        <div class="card">
+          <h3>AI Risk Without Clear Rules</h3>
+          <p>Councils and engineering firms face mounting pressure to adopt AI—without tender clauses, disclosure rules, or auditable sign-off workflows to manage liability.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="alt">
+    <div class="container">
+      <h2>Our 5-Stage Engineering Approach</h2>
+      <p style="color:var(--slate);max-width:720px;">Practical, vendor-neutral governance and modernisation across civil, structural, environmental, and municipal engineering assets.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>01. Assess</h3>
+          <p>System hardening reviews, record maturity audits, ISO 9001/27001/42001 gap checks, and Executive/ARIC scorecards.</p>
+        </div>
+        <div class="card">
+          <h3>02. Educate</h3>
+          <p>Vendor-neutral workshops for Councillors, Executives, Engineers, and Field Crews on AI literacy and knowledge capture.</p>
+        </div>
+        <div class="card">
+          <h3>03. Establish</h3>
+          <p>Policies, SOPs, AI-ready tender requirements, and stormwater &amp; natural hazard sensor governance.</p>
+        </div>
+        <div class="card">
+          <h3>04. Digest</h3>
+          <p>Offline Scan &amp; Digest to archival PDF/A, metadata extraction, and telemetry-to-record mapping.</p>
+        </div>
+        <div class="card">
+          <h3>05. Enable</h3>
+          <p>Turnkey IT Handoff Packages (PDF/A, JSON, CSV) handed directly to your internal IT team.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="security">
+    <div class="container">
+      <h2>Strict Client Isolation &amp; Australian Data Sovereignty</h2>
+      <p style="color:var(--slate);max-width:760px;">One Client = One Vault. Zero cross-client sharing and zero third-party model training.</p>
+      <table>
+        <thead>
+          <tr><th>Protection Tier</th><th>How Data Is Handled</th><th>AI Environment</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Tier 1: Isolated Client Vault</strong></td>
+            <td>Dedicated single-tenant workspace per client; purged on completion.</td>
+            <td>Anthropic Claude (Enterprise / Team) — zero model training.</td>
+          </tr>
+          <tr>
+            <td><strong>Tier 2: Australian Private Cloud API</strong></td>
+            <td>Zero Data Retention (ZDR) inside Sydney or Melbourne regions.</td>
+            <td>Claude via AWS Bedrock (<code>ap-southeast-2</code>) or Vertex AI (<code>australia-southeast1</code>).</td>
+          </tr>
+          <tr>
+            <td><strong>Tier 3: Air-Gapped / Client-Hosted</strong></td>
+            <td>Zero data leaves your network. Offline PDF/A conversion only.</td>
+            <td>No external AI used; schemas supplied for your IT team.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p><a href="/security/claude-pdfa-isolation/" style="color:var(--teal);font-weight:600;text-decoration:none;">Read our full Data Security &amp; PDF/A architecture →</a></p>
+    </div>
+  </section>
+
+  <section id="contact" class="alt">
+    <div class="container">
+      <h2>Ready for a Confidential 20-Minute Briefing?</h2>
+      <p style="color:var(--slate);max-width:680px;margin-bottom:1.25rem;">Talk directly with David Nixon about a fixed-fee <strong>2-Week Diagnostic</strong>, Local Buy LB312 VendorPanel engagement, or engineering system hardening review.</p>
+      <p><strong>Email:</strong> <a href="mailto:david@davidnixonconsulting.com.au" style="color:var(--teal);font-weight:600;text-decoration:none;">david@davidnixonconsulting.com.au</a></p>
+      <p style="margin-top:.5rem;"><strong>Procurement:</strong> QLD Local Buy <strong>LB312</strong> (Engineering &amp; Environmental Consultancy) • NSW <strong>LGP1208-5</strong> Aligned</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <strong>David Nixon Consulting</strong> | A division of <a href="https://stormwaterservices.au/">Stormwater Services Australia</a><br>
+      226 Crown Street, Darlinghurst NSW 2010 • <a href="mailto:david@davidnixonconsulting.com.au">david@davidnixonconsulting.com.au</a><br>
+      ISO 9001 | ISO/IEC 27001 | AS ISO/IEC 42001 Aligned • Local Buy LB312 Appointed Supplier • Zero Software Lock-In
+    </div>
+  </footer>
+
+</body>
+</html>
